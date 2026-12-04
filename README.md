@@ -49,9 +49,10 @@ Circuit Connections
 }
 
 
-    Output
+   ## Output
+
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/8c74c893-3823-484c-a450-bfad01ea2f3a" />
 
 
-
-    Result
+    ## Result
 Thus, a push button was successfully interfaced with the STM32 microcontroller, and the LED was controlled based on the status of the push butto
